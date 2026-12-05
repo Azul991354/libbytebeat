@@ -1241,5 +1241,3 @@ expression as a normalized floating-point amplitude.
 **Funcbeat:** In this implementation, a simple function-like input form
 that extracts a return expression; it is not a JavaScript function
 runtime.
-
-# 43. Final usage pattern
