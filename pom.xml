@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.github.Azul991354</groupId>
+    <artifactId>libbytebeat</artifactId>
+    <version>1.0.0</version>
+    <packaging>aar</packaging>
+    <name>LibBytebeat</name>
+    <description>
+        Offline Java Bytebeat audio library for Android.
+    </description>
+    <url>https://github.com/Azul991354/libbytebeat</url>
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/license/mit</url>
+        </license>
+    </licenses>
+    <scm>
+        <url>https://github.com/Azul991354/libbytebeat</url>
+        <connection>
+            scm:git:https://github.com/Azul991354/libbytebeat.git
+        </connection>
+    </scm>
+    <developers>
+        <developer>
+            <id>Azul991354</id>
+            <name>Azul991354</name>
+        </developer>
+    </developers>
+</project>
