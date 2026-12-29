@@ -11,6 +11,14 @@
     <title>LibBytebeat — Android Bytebeat Library</title>
 
     <style>
+        @font-face {
+            font-family: "LibBytebeat Sans";
+            src: url("fonts/LibBytebeat_Sans-Regular.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
         :root {
             color-scheme: dark;
             --bg: #080b10;
@@ -74,6 +82,14 @@
             color: var(--muted);
         }
 
+        /* Custom LibBytebeat typography */
+        .brand,
+        .brand-name {
+            font-family: "LibBytebeat Sans", sans-serif !important;
+            font-weight: 400;
+            letter-spacing: normal;
+        }
+
         .navbar {
             position: sticky;
             top: 0;
@@ -93,8 +109,6 @@
 
         .brand {
             font-size: 23px;
-            font-weight: 750;
-            letter-spacing: -1px;
         }
 
         .brand span {
@@ -154,7 +168,7 @@
             margin: 24px 0 18px;
         }
 
-        h1 span {
+        .brand-name span {
             color: var(--accent);
         }
 
@@ -539,7 +553,9 @@
                     Version 1.0.0
                 </div>
 
-                <h1>Lib<span>Bytebeat</span></h1>
+                <h1 class="brand-name">
+                    Lib<span>Bytebeat</span>
+                </h1>
 
                 <p class="hero-description">
                     A lightweight, offline bytebeat synthesis library
@@ -657,7 +673,7 @@
             <div class="container">
 
                 <div class="section-label">02 / Downloads</div>
-                <h2>Download LibBytebeat</h2>
+                <h2>Download the library</h2>
 
                 <p class="muted">
                     Choose the library format supported by your
@@ -717,7 +733,7 @@
                 <h2>Gradle integration</h2>
 
                 <p class="muted">
-                    Integrate LibBytebeat into your Android project
+                    Integrate the library into your Android project
                     through JitPack without manually downloading
                     the library, provided the JitPack build is available.
                 </p>
@@ -866,7 +882,7 @@
                 <h2>Getting started</h2>
 
                 <p class="muted">
-                    Start using LibBytebeat in your Android
+                    Start using the library in your Android
                     or Sketchware Pro application.
                 </p>
 
@@ -935,8 +951,7 @@ libbytebeat.REPRODUCE("music1");</code></pre>
 
                                 <pre><code>libbytebeat.PAUSE("music1");
 libbytebeat.RESUME("music1");
-libbytebeat.STOP("music1");
-libbytebeat.RESTART("music1");</code></pre>
+libbytebeat.STOP("music1");</code></pre>
                             </div>
                         </div>
                     </div>
@@ -995,32 +1010,8 @@ libbytebeat.RESTART("music1");</code></pre>
                                 <td>Stop an individual track.</td>
                             </tr>
                             <tr>
-                                <td><code>STOP_ALL()</code></td>
-                                <td>Stop all tracks.</td>
-                            </tr>
-                            <tr>
-                                <td><code>RESTART(id)</code></td>
-                                <td>Restart a track.</td>
-                            </tr>
-                            <tr>
                                 <td><code>VOLUME(id, volume)</code></td>
                                 <td>Adjust individual track volume.</td>
-                            </tr>
-                            <tr>
-                                <td><code>MASTER_VOLUME(volume)</code></td>
-                                <td>Adjust global volume.</td>
-                            </tr>
-                            <tr>
-                                <td><code>SET_SAMPLERATE(id, rate)</code></td>
-                                <td>Change the sample rate.</td>
-                            </tr>
-                            <tr>
-                                <td><code>SET_LOOP(id, enabled)</code></td>
-                                <td>Enable or disable looping.</td>
-                            </tr>
-                            <tr>
-                                <td><code>REMOVE(id)</code></td>
-                                <td>Remove a registered track.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -1037,7 +1028,7 @@ libbytebeat.RESTART("music1");</code></pre>
 
                 <p class="muted">
                     Explore the source code, report bugs, suggest
-                    improvements and contribute to LibBytebeat.
+                    improvements and contribute to the project.
                 </p>
 
                 <div class="actions">
@@ -1071,7 +1062,7 @@ libbytebeat.RESTART("music1");</code></pre>
         <div class="container footer-inner">
 
             <div>
-                <strong>LibBytebeat</strong>
+                <strong class="brand">LibBytebeat</strong>
                 <br>
                 Created by
                 <a href="https://github.com/Azul991354"
